@@ -1,36 +1,6 @@
-.slide {
-  background: #121212;
-  color: white;
-  padding: 40px;
-  border-radius: 15px;
-  width: 700px;
-  margin: 40px auto;
-  font-family: Arial, sans-serif;
-}
-
-h2 {
-  text-align: center;
-  margin-bottom: 20px;
-}
-
-ul {
-  list-style: none;
-  padding-left: 0;
-}
-
-li {
-  margin: 10px 0;
-  position: relative;
-  padding-left: 20px;
-}
-
-li::before {
-  content: "◦";
-  position: absolute;
-  left: 0;
-  color: #00d4ff;
-}
-
-.sub-list {
-  margin-left: 20px;
-}
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Oswald:wght@400;500;600&display=swap');
+:root { --ink:#11110f; --paper:#f2efe7; --signal:#f04d2f; --muted:#77746d; }
+* { box-sizing:border-box; }
+html { background:var(--paper); }
+body { margin:0; font-family:"DM Mono",monospace; color:var(--ink); -webkit-font-smoothing:antialiased; }
+button,input { font:inherit; } button { cursor:pointer; } ::selection { background:var(--signal); color:#fff; }

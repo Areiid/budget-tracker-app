@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import "./App.css";
 
 import BudgetTracker from "./components/BudgetTracker";
 import Login from "./components/Login";
